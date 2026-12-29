@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clinic Appointment Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app"></div>
+
+  <dialog id="doctor-dialog">
+    <form data-form="doctor" novalidate>
+      <h2 id="doctor-dialog-title">Add doctor</h2>
+      <input type="hidden" name="id">
+      <label>Doctor name
+        <input type="text" name="name" placeholder="Dr. Maria Santos" autocomplete="off">
+      </label>
+      <label>Specialization
+        <select name="specialty"></select>
+      </label>
+      <p class="error" role="alert"></p>
+      <div class="row end">
+        <button type="button" class="btn ghost" data-action="close-dialog">Cancel</button>
+        <button type="submit" class="btn primary">Save doctor</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="script.js"></script>
+</body>
+</html>
